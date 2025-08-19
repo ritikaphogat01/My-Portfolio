@@ -1,0 +1,23 @@
+@import "tailwindcss";
+/* 3D Perspective */
+.perspective {
+  perspective: 1000px;
+}
+
+/* Keep 3D transforms */
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Hide backside */
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Rotate Y axis 180deg */
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+html {
+  scroll-behavior: smooth;
+}
