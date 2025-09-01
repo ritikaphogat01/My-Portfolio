@@ -3,7 +3,7 @@ import Holla from "../assets/Holla.png";
 import Country  from "../assets/country.png";
 import Online from "../assets/online.png";
 import Tic from "../assets/tic.png";
-import Auth from "../assets/authBg.png";
+import Food from "../assets/food.png";
 import number from "../assets/number.png"
 
 
@@ -42,9 +42,10 @@ const projects = [
   },
   {
     id: 6,
-    title: "Auth Project",
-    img: Auth,
-    link: "#",
+    title: "Food App",
+    img: Food,
+    link: "https://food-ordering-app-sandy-xi.vercel.app/",
+  //  link:" https://ai-voicee.onrender.com",
   },
 ];
 
